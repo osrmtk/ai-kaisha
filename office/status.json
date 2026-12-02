@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:42:24+09:00",
+  "updated_at": "2026-12-02T18:31:09+09:00",
   "staff": {
     "migiude": {
       "last_active": null,
@@ -14,7 +14,7 @@
       "latest": "その他の作業"
     },
     "owner": {
-      "last_active": "2026-11-26T13:53:53+09:00",
+      "last_active": "2026-12-01T20:45:18+09:00",
       "latest": "日報を作成",
       "pending_decisions": 0
     }
