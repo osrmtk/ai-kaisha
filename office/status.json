@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:44:03+09:00",
+  "updated_at": "2026-12-06T19:57:38+09:00",
   "staff": {
     "migiude": {
       "last_active": null,
@@ -14,7 +14,7 @@
       "latest": "その他の作業"
     },
     "owner": {
-      "last_active": "2026-12-05T13:15:28+09:00",
+      "last_active": "2026-12-06T12:50:08+09:00",
       "latest": "日報を作成",
       "pending_decisions": 0
     }
@@ -25,5 +25,11 @@
     "ready": 3,
     "public": 5
   },
-  "timeline": []
+  "timeline": [
+    {
+      "at": "2026-12-06T12:50:08+09:00",
+      "who": "owner",
+      "what": "日報を作成"
+    }
+  ]
 }
