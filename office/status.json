@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:46:54+09:00",
+  "updated_at": "2026-12-21T03:54:46+09:00",
   "staff": {
     "migiude": {
       "last_active": null,
@@ -25,11 +25,5 @@
     "ready": 3,
     "public": 5
   },
-  "timeline": [
-    {
-      "at": "2026-12-20T10:48:58+09:00",
-      "who": "owner",
-      "what": "日報を作成"
-    }
-  ]
+  "timeline": []
 }
