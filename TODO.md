@@ -9,6 +9,16 @@ AI はここを見て仕事を選びます。書き方は AGENTS.md の「仕事
 - [ ] 時給・残業代のかんたん計算
 - [ ] 文字数カウント（原稿用紙の枚数、SNS の文字数制限つき）
 
+### 2026-12-28 検証候補（制作前に需要を確認）
+公式資料で困りごとの実在を確認。無料競合もすでに存在するため、月間検索量・市場全体の供給不足・売上は未確認。下記の差分が既存無料ツールで十分に解決する場合は制作しない。
+
+- [ ] 年払い・月払いの更新後総額と一括支払額（13〜24か月、同一機能・同時開始・返金なしを前提に、年払い継続／月払い継続／初年年払い→翌年は必要月数だけ月払いを比較。自動更新と再購入を分け、更新予定価格が不明なら不明と表示。）
+  - 根拠: [YouTube公式・年間プラン](https://support.google.com/youtube/answer/11417260?co=GENIE.Platform%3DDesktop&hl=ja)。競合: [LomWorks](https://lomworks.com/tools/annual-vs-monthly)、[年払い比較](https://tools.novamor.jp/plancompare/)。既存の単年比較だけでなく、更新後の支払総額・最大一括支出を同じ画面で比較する仮説。架空例: 月600円・年6,000円、13か月利用なら月7,800円、年を2回購入12,000円、初年年払い＋1か月月払い6,600円。更新価格据え置き、切替可能時のみ。
+- [ ] 使い切れる量で比較する買い物単価（パック価格・量・必要量・実際に使える量を入力し、購入個数、支払総額、余り、使った100gあたり費用を比較。使い切れない量は費用から除かない。食品の安全性・消費期限は判定しない。）
+  - 根拠: [消費者庁・食品ロス削減](https://www.caa.go.jp/policies/policy/consumer_policy/information/food_loss/pamphlet/)。競合: [販売のひろば](https://kaihiro.jp/hanbai/tools/yoryo-tanka/)、[単価比較](https://sqztop.com/ja/tanka)。架空例: A 500g398円を2個、B 1kg698円、必要量600g、残り廃棄ならA796円・B698円、使った100g当たり約133円・116円。同じ条件・品質・単位。
+- [ ] レシート金額別のポイント端数比較（実際に予定する複数決済ごとの対象額と付与単位を入力し、都度切捨て・月間合算切捨て・上限を比較。特典の対象外・税込税抜・ポイント利用分は入力条件として明記し、特定カードの還元保証や決済追加はしない。）
+  - 根拠: [d払い公式・ポイントの対象額](https://service.smt.docomo.ne.jp/keitai_payment/dpoint/)、[支払方法別基本還元](https://service.smt.docomo.ne.jp/keitai_payment/guide/wallet/payment.html)。競合: [合計計算サイト](https://www.calc-sum.com/points/point_calculator)、[趣味ラボ](https://shumi-lab.jp/poikatsu/kangen-keisan/)。単一額×回数の比較ではなく異なる決済額の一覧と上限を同時に検査する仮説。架空例: 99円と101円の対象決済を100円で1P・都度切捨てなら1P、月合算なら2P。月上限1Pなら両方1P。
+
 ## 作業中
 （なし）
 
